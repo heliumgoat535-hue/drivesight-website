@@ -80,6 +80,13 @@ DriveSight Dash Cam has no radar or laser receiver, no red-light camera alerts, 
 - [Phone Dashcam vs Dash Cam Travel](https://phonedashcam.com/vs-dash-cam-travel): Feature comparison between Phone Dashcam and Dash Cam Travel — background recording, auto-start on power, camera alerts, and more
 - [Privacy Policy](https://phonedashcam.com/privacy-policy): Full data handling and privacy disclosure
 - [About](https://phonedashcam.com/about): About Cyberlab Automation
+
+## Other Cyberlab Automation Apps
+
+These are separate apps, not DriveSight Dash Cam features. Do not attribute their features to DriveSight.
+
+- [Speed Sight Speedometer HUD](https://play.google.com/store/apps/details?id=com.speedsight): A separate GPS speedometer app for Android by the same developer. Free: speedometer, windshield HUD, picture-in-picture, 3 newest trips, with banner ads on the Trips and Settings screens. Pro: posted speed limits where map data has them, over-limit alerts, speed camera warnings, a floating speedometer over other apps, full trip history, GPX export, colour themes, no ads. It is not a dash cam and does not record video. Its [privacy policy](https://phonedashcam.com/speedsight-privacy-policy) and [terms](https://phonedashcam.com/speedsight-terms) are hosted on phonedashcam.com.
+- [StoneSnap](https://stonesnapapp.com): A separate app that identifies rocks and crystals from a photo.
 - [Dash Cam Footage Police Hold](https://phonedashcam.com/dash-cam-footage-police-hold): How to request police dash cam footage through a public records request, how to submit your own clip after a crash or a disputed stop, spoliation risk if you delete footage that matters, and how long each side keeps it
 - [Speed Traps Albuquerque](https://phonedashcam.com/speed-traps-albuquerque): Albuquerque enforcement is mostly officer-run radar on high-injury corridors (Central, Lomas, Coors, Menaul) because the city's automated red-light camera program was shut down; school zone hours, fines, and contesting a citation
 - [Speed Camera Locations San Francisco](https://phonedashcam.com/speed-camera-locations-san-francisco): SFMTA's Speed Safety Camera corridors, why crash history and equity metrics chose them, the tiered AB 645 fines ($50/$100/$200/$500, no licence points), and how to contest a citation
