@@ -4,7 +4,7 @@
 
 ## About
 
-DriveSight Dash Cam is developed by Cyberlab Automation, an independent software studio. Recording, trip logs and weather warnings are free. The other features are part of Pro, a subscription you can cancel in Google Play. New users get their first drives with every Pro feature before Pro locks.
+DriveSight Dash Cam is developed by Cyberlab Automation, an independent software studio. Recording, trip logs and weather warnings are free. The other features are part of Pro, a subscription you can cancel in Google Play. New subscribers can start the yearly plan with a 7-day free trial. Pro features are not available without a subscription.
 
 Video is recorded to the phone and AI detection runs on the phone. Clips leave the phone only if you turn on Google Drive backup (Pro, to your own Google Drive) or open the parking-mode live view. Camera, police, traffic and aircraft alerts load over mobile data as you drive; only the UK and France speed camera lists are built into the app.
 
@@ -37,7 +37,7 @@ DriveSight Dash Cam has no radar or laser receiver, no red-light camera alerts, 
 
 - **Free**: recording, 1 to 2 hours of loop video, trip logs, speedometer and speed limit, photos, weather warnings
 - **Pro**: $4.99 a month or $29.99 a year, everything in the Pro list above
-- New users get their first drives with all Pro features before Pro locks
+- New subscribers can start the yearly plan with a 7-day free trial; Pro features are not available without a subscription
 
 ## App Availability
 
