@@ -208,7 +208,7 @@ const FOOTER = `
   <div class="footer-inner">
     <div class="footer-brand">
       <div class="nav-logo"><img decoding="async" width="32" height="32" src="/assets/icon-512.webp" alt="" style="width:32px;height:32px;border-radius:6px" loading="lazy"><span>drivesight</span></div>
-      <p>The smartest AI dash cam app on Android. Parking mode, crash detection, cloud backup, and 336,000+ camera alerts. Built by Cyberlab Automation.</p>
+      <p>An Android dash cam app. Loop recording, trip logs and weather warnings are free; alerts, AI detection, parking mode and crash clips need Pro. Built by Cyberlab Automation.</p>
     </div>
     <div class="footer-col"><p class="footer-col-head">Product</p><a href="/#features">App Features</a><a href="/police-aircraft-tracker-app">Police Aircraft Tracker</a><a href="/accessories">Accessories &amp; Mounts</a></div>
     <div class="footer-col"><p class="footer-col-head">Blog</p><a href="${BLOG_PREFIX}">Latest posts</a><a href="${routePath('category')}">Categories</a><a href="${routePath('author')}">Authors</a><a href="${ARCHIVE_PATH}">Guide archive</a><a href="${RSS_PATH}">RSS feed</a></div>
