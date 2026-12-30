@@ -53,7 +53,6 @@ DriveSight Dash Cam has no radar or laser receiver, no red-light camera alerts, 
 
 - [Homepage](https://phonedashcam.com/): App overview, features, pricing, FAQ, and download link
 - [Features](https://phonedashcam.com/phone-dashcam-features-2026): Full feature breakdown for all dashcam capabilities
-- [Traffic Map](https://phonedashcam.com/traffic-map): New crowd-sourced road-busyness map — dashcam AI counts vehicles per mile; anonymous community data makes roads glow by traffic level
 - [Android Dash Cam App](https://phonedashcam.com/android-dash-cam): Guide to using an Android phone as a dash cam; comparison vs hardware dashcams
 - [Turn an Old Phone into a Dashcam](https://phonedashcam.com/turn-old-phone-into-dashcam): Step-by-step setup guide with mount and charger recommendations
 - [Best Dash Cam App for Android](https://phonedashcam.com/best-dash-cam-app-android): Five Android dash cam apps ranked (DriveSight Dash Cam, Droid Dashcam, Driver, Dash Cam Travel, Drive Recorder) with a dated feature table; explains why AutoGuard is not ranked and that AutoBoy left Google Play in 2024
@@ -62,8 +61,8 @@ DriveSight Dash Cam has no radar or laser receiver, no red-light camera alerts, 
 - [Best Radar Detector Apps 2026](https://phonedashcam.com/best-radar-detector-apps-2026): Guide to radar detector and police alert apps for Android
 - [Do Radar Detector Apps Work?](https://phonedashcam.com/radar-detector-app-ground-and-air): Why a phone cannot detect police radar, what radar detectors miss (speed cameras and Flock readers), and how mapped cameras, driver reports and aircraft position data cover ground and air enforcement
 - [Police Aircraft Tracker App](https://phonedashcam.com/police-aircraft-tracker-app): Real DriveSight aircraft alerts, including a Chicago Police Department Bell 429 helicopter and a government Gulfstream, with altitude and distance; how the tracker works
-- [Dashcam App for Android Auto](https://phonedashcam.com/dashcam-app-android-auto): How Phone Dashcam integrates with Android Auto
-- [Police Alerts on Android Auto](https://phonedashcam.com/police-alerts-android-auto): Guide to using camera and police alerts through Android Auto
+- [Dash Cam Apps and Android Auto](https://phonedashcam.com/dashcam-app-android-auto): What works with Android Auto today (the current DriveSight version has no car-screen app)
+- [Police Alerts and Android Auto](https://phonedashcam.com/police-alerts-android-auto): How police alerts work alongside Android Auto
 - [Phone Dashcam — Not What You Think](https://phonedashcam.com/phone-dashcam-not-what-you-think): Explainer on privacy, data handling, and what the app actually does
 - [Deer Detection Dashcam](https://phonedashcam.com/dashcam-deer-detection): How Phone Dashcam detects deer and wildlife using on-device AI
 - [Dashcam Parking Mode](https://phonedashcam.com/dashcam-parking-mode): How dashcam parking mode works on Android — motion detection, auto-save, battery management, and strobe deterrent
