@@ -7,6 +7,7 @@
 // served instead of an error page (stale-while-error).
 
 import { API_URL_DEFAULT, BLOG_PREFIX, SITE_URL } from './config.js';
+import { withSummaries } from './summaries.js';
 
 export const FRESH_TTL = {
   posts: 300,
@@ -176,8 +177,10 @@ export function createClient(env, ctx, deps = {}) {
   }
 
   return {
-    posts: ({ limit, cursor, category, author, tag, sort } = {}) =>
-      get('posts', '/v1/content/posts', { limit, cursor, category, author, tag, sort }),
+    posts: async ({ limit, cursor, category, author, tag, sort } = {}) => {
+      const res = await get('posts', '/v1/content/posts', { limit, cursor, category, author, tag, sort });
+      return Array.isArray(res?.data) ? { ...res, data: withSummaries(res.data) } : res;
+    },
     // null when there is no such post
     post: (slug) => get('post', '/v1/content/post', { slug }, { notFoundValue: null }),
     routes: () => get('routes', '/v1/content/routes'),
@@ -195,7 +198,7 @@ export function createClient(env, ctx, deps = {}) {
       if (res.type === 'not-found') return null;
       return res.data ?? res;
     },
-    rss: ({ limit } = {}) => get('rss', '/v1/content/rss', { limit }),
+    rss: async ({ limit } = {}) => withSummaries(await get('rss', '/v1/content/rss', { limit })),
     isConfigured: () => Boolean(apiKey),
   };
 }

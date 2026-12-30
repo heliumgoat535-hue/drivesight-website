@@ -1,6 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { createClient, cacheKeyFor, OpinlyError, OpinlyConfigError } from '../src/opinly/client.js';
+import { SUMMARY_OVERRIDES } from '../src/opinly/summaries.js';
 
 function fakeCache() {
   const store = new Map();
@@ -88,4 +89,16 @@ test('throws OpinlyConfigError without an API key', async () => {
   const client = createClient({}, null, { fetch: fetchStub(() => new Response('{}')), cache: fakeCache() });
   assert.equal(client.isConfigured(), false);
   await assert.rejects(client.posts(), (e) => e instanceof OpinlyConfigError);
+});
+
+test('posts and rss replace the known-wrong summaries and leave the rest alone', async () => {
+  const slug = 'que-graba-tu-movil-con-la-deteccion-de-colisiones-por-ia';
+  const items = [{ slug, title: 'T', description: 'por IA' }, { slug: 'other', title: 'O', description: 'keep' }];
+  const fetch = fetchStub((url) => new Response(JSON.stringify(url.includes('/rss') ? items : { data: items, has_more: false })));
+  const client = createClient(env, null, { fetch, cache: fakeCache() });
+  for (const list of [(await client.posts({ limit: 5 })).data, await client.rss({ limit: 5 })]) {
+    assert.equal(list[0].description, SUMMARY_OVERRIDES.get(slug));
+    assert.equal(list[0].title, 'T');
+    assert.deepEqual(list[1], items[1]);
+  }
 });
