@@ -170,7 +170,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <div style="font-size:1.1rem; font-weight:700; color:var(--text-bright); margin-bottom:4px;">Cyberlab Automation</div>
             <div style="font-size:0.85rem; color:var(--green); margin-bottom:10px;">Android Developer &amp; Author</div>
             <div style="font-size:0.85rem; margin-bottom:10px;"><a href="/author/cyberlab-automation" style="color:var(--green);text-decoration:underline;">Author page and guides</a></div>
-            <p style="font-size:0.9rem; color:var(--text); line-height:1.7; margin:0;">Independent Android developer specializing in real-time computer vision, background services, and sensor fusion on mobile hardware. Built DriveSight after a $200 hardware dashcam overheated and lost footage from a rear-end collision. Has been running the app as a daily driver since early 2025 — including two deer strikes that the AI detection caught on camera. Deep experience with Android Camera2 API, CameraX, YOLOv8 on-device inference via NCNN, accelerometer-based event detection, and foreground service lifecycle management on Android 8–14.</p>
+            <p style="font-size:0.9rem; color:var(--text); line-height:1.7; margin:0;">Independent Android developer specializing in real-time computer vision, background services, and sensor fusion on mobile hardware. Built DriveSight after a $200 hardware dashcam overheated and lost footage from a rear-end collision. Has been running the app as a daily driver since early 2025 — including two deer strikes that the AI detection caught on camera. Deep experience with Android Camera2 API, CameraX, on-device YOLO inference with LiteRT, accelerometer-based event detection, and foreground service lifecycle management on Android 8–14.</p>
         </div>
     </div>
 
@@ -179,25 +179,25 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <p>DriveSight started as a side project to solve a simple problem: turn a spare Android phone into a full dashcam without buying new hardware. It grew into a complete driving safety platform with features most hardware dashcams still don't offer.</p>
 
     <h2>What DriveSight Does</h2>
-    <p>The app runs on any Android phone (8.0+) and records continuously in a loop. When something happens, it saves the clip automatically. But recording is just the baseline. Here's what sets it apart:</p>
+    <p>The app runs on Android 8.0 and newer and records continuously in a loop. Recording, trip logs, the speedometer with the posted speed limit and severe weather warnings are free. These features are part of Pro:</p>
     <ul>
-        <li><strong>Parking mode</strong> &mdash; motion-activated recording that guards your car when you're not in it. Screen dims to near-zero on AMOLED to save battery.</li>
-        <li><strong>Crash detection</strong> &mdash; accelerometer-based impact sensing that auto-saves footage the moment a collision is detected.</li>
-        <li><strong>336,000+ camera alerts</strong> &mdash; a built-in offline database of speed cameras, red light cameras, Flock ALPR readers, and reported police speed traps across the US.</li>
-        <li><strong>AI object detection</strong> &mdash; on-device YOLOv8 model that identifies vehicles, pedestrians, and objects in real time. No cloud processing, no data leaves your phone.</li>
-        <li><strong>Google Drive backup</strong> &mdash; automatic cloud sync over WiFi. Your footage is always recoverable even if the phone is damaged.</li>
-        <li><strong>Dual camera</strong> &mdash; record front and rear simultaneously on supported devices.</li>
+        <li><strong>Parking mode</strong> &mdash; motion-activated recording that guards your car when you're not in it. The screen dims to near-black to save battery.</li>
+        <li><strong>Crash detection</strong> &mdash; accelerometer-based impact sensing that locks the clip when it detects a collision, so loop recording cannot overwrite it.</li>
+        <li><strong>Camera, police and aircraft alerts</strong> &mdash; speed cameras, Flock and other license plate readers, police reports from other drivers, and police aircraft that broadcast their position. These load over mobile data as you drive. The app does not alert for red-light cameras.</li>
+        <li><strong>AI object detection</strong> &mdash; on-device models that identify vehicles, pedestrians and animals in real time. The video is analyzed on the phone, not in the cloud.</li>
+        <li><strong>Google Drive backup</strong> &mdash; crash and parking clips upload to your own Google Drive on their own, so a copy can survive if the phone is damaged or stolen.</li>
+        <li><strong>Dual camera</strong> &mdash; record the road and the cabin together on phones that support it.</li>
     </ul>
 
     <h2>By the Numbers</h2>
     <div class="stat-grid">
         <div class="stat-card">
-            <span class="number">336K+</span>
-            <span class="label">Camera locations in database</span>
+            <span class="number">35</span>
+            <span class="label">Countries with free severe weather warnings</span>
         </div>
         <div class="stat-card">
             <span class="number">$0</span>
-            <span class="label">To record, lock crash clips, run parking mode and back up to Drive</span>
+            <span class="label">To record in the background, log trips and get weather warnings</span>
         </div>
         <div class="stat-card">
             <span class="number">100%</span>
@@ -217,22 +217,22 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
         <div class="timeline-item">
             <h3>Mid 2025 &mdash; Parking Mode &amp; Crash Detection</h3>
-            <p>Added motion-activated parking mode and accelerometer-based crash detection. These two features alone replaced the most expensive hardware dashcam features.</p>
+            <p>Added motion-activated parking mode and accelerometer-based crash detection. Both are part of Pro today.</p>
         </div>
         <div class="timeline-item">
-            <h3>Late 2025 &mdash; Camera Alert Database</h3>
-            <p>Integrated a 336,000+ location database of speed cameras, red light cameras, and Flock Safety ALPR readers. The database works fully offline &mdash; no internet required while driving.</p>
+            <h3>Late 2025 &mdash; Camera Alerts</h3>
+            <p>Added alerts for speed cameras and Flock Safety plate readers. They now load over mobile data as you drive; the UK and France speed camera lists are built into the app.</p>
         </div>
         <div class="timeline-item">
             <h3>Early 2026 &mdash; AI Detection &amp; Pro Launch</h3>
-            <p>Shipped on-device AI object detection using YOLOv8, Google Drive cloud backup, and the Pro subscription ($6.99/month or $29.99/year). Published on Google Play.</p>
+            <p>Shipped on-device AI object detection with YOLO, Google Drive backup, and the Pro subscription. Published on Google Play.</p>
         </div>
     </div>
 
     <h2>Our Approach</h2>
-    <p>Privacy-first. Everything runs on your phone. Video never touches our servers. AI processing happens locally. Cloud backup goes to your Google Drive, not ours. We collect anonymous crash reports to improve the app and nothing else.</p>
-    <p>The core app is free. Pro is $6.99/month or $29.99/year — cancel anytime from the Play Store. No hidden fees, no upsells.</p>
-    <p>No bloat. The app does one thing well: protect you on the road. No social features, no gamification, no unnecessary permissions.</p>
+    <p>Your video is recorded and analyzed on your phone, and we do not store it on our servers. Backup goes to your Google Drive, not ours. The app does send usage events and crash reports, and alerts use your location; the <a href="/privacy-policy" style="color:var(--green);text-decoration:underline;">privacy policy</a> lists what is sent and to whom.</p>
+    <p>The core app is free and has no ads. Pro is $4.99/month or $29.99/year. Cancel anytime from the Play Store.</p>
+    <p>No bloat. The app does one thing well: protect you on the road. No social feed and no gamification.</p>
 
     <h2>Also from Cyberlab Automation</h2>
     <p><a href="https://play.google.com/store/apps/details?id=com.speedsight&amp;referrer=utm_source%3Dphonedashcam.com%26utm_medium%3Dweb%26utm_campaign%3Dabout" style="color:var(--green);text-decoration:underline;" target="_blank" rel="noopener">Speed Sight Speedometer HUD</a> is our GPS speedometer for Android: a windshield HUD, a picture-in-picture window and a floating speedometer over other apps, with trip history saved on the phone. Pro adds posted speed limits, over-limit alerts and speed camera warnings. Its <a href="/speedsight-privacy-policy" style="color:var(--green);text-decoration:underline;">privacy policy</a> and <a href="/speedsight-terms" style="color:var(--green);text-decoration:underline;">terms</a> are here on this site.</p>
@@ -250,7 +250,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 <img decoding="async" width="1024" height="1024" src="assets/icon-512.webp" alt="DriveSight" style="width:32px;height:32px;border-radius:6px;" loading="lazy">
                 <span style="font-weight:600;letter-spacing:-0.02em;"><em style="font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;color:var(--green);">d</em>rivesight</span>
             </div>
-            <p>The smartest AI dash cam app on Android. Parking mode, crash detection, cloud backup, and 336,000+ camera alerts. Built by Cyberlab Automation.</p>
+            <p>The smartest AI dash cam app on Android. Parking mode, crash detection, cloud backup, and speed camera alerts. Built by Cyberlab Automation.</p>
         </div>
         <div class="footer-col">
             <h3>Product</h3>
