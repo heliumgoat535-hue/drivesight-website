@@ -60,6 +60,8 @@ DriveSight Dash Cam has no radar or laser receiver, no red-light camera alerts, 
 - [Phone Dashcam vs Real Dashcam](https://phonedashcam.com/phone-dashcam-vs-real-dashcam): Head-to-head comparison of phone apps vs dedicated hardware dashcams
 - [Best Speed Camera Apps 2026](https://phonedashcam.com/best-speed-camera-apps-2026): Ranked comparison of speed camera alert apps for Android
 - [Best Radar Detector Apps 2026](https://phonedashcam.com/best-radar-detector-apps-2026): Guide to radar detector and police alert apps for Android
+- [Do Radar Detector Apps Work?](https://phonedashcam.com/radar-detector-app-ground-and-air): Why a phone cannot detect police radar, what radar detectors miss (speed cameras and Flock readers), and how mapped cameras, driver reports and aircraft position data cover ground and air enforcement
+- [Police Aircraft Tracker App](https://phonedashcam.com/police-aircraft-tracker-app): Real DriveSight aircraft alerts, including a Chicago Police Department Bell 429 helicopter and a government Gulfstream, with altitude and distance; how the tracker works
 - [Dashcam App for Android Auto](https://phonedashcam.com/dashcam-app-android-auto): How Phone Dashcam integrates with Android Auto
 - [Police Alerts on Android Auto](https://phonedashcam.com/police-alerts-android-auto): Guide to using camera and police alerts through Android Auto
 - [Phone Dashcam — Not What You Think](https://phonedashcam.com/phone-dashcam-not-what-you-think): Explainer on privacy, data handling, and what the app actually does
@@ -80,6 +82,14 @@ DriveSight Dash Cam has no radar or laser receiver, no red-light camera alerts, 
 - [Phone Dashcam vs Dash Cam Travel](https://phonedashcam.com/vs-dash-cam-travel): Feature comparison between Phone Dashcam and Dash Cam Travel — background recording, auto-start on power, camera alerts, and more
 - [Privacy Policy](https://phonedashcam.com/privacy-policy): Full data handling and privacy disclosure
 - [About](https://phonedashcam.com/about): About Cyberlab Automation
+- [Press Kit](https://phonedashcam.com/press): Facts, screenshots, story angles and contact details for writers covering DriveSight
+
+## Other Languages
+
+- [Deutsch](https://phonedashcam.com/de/): German homepage
+- [Nederlands](https://phonedashcam.com/nl/): Dutch homepage
+- [Русский](https://phonedashcam.com/ru/): Russian homepage
+- [Português](https://phonedashcam.com/pt/): Portuguese homepage for Brazil
 
 ## Other Cyberlab Automation Apps
 
