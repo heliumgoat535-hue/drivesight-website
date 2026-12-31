@@ -55,7 +55,7 @@ DriveSight Dash Cam has no radar or laser receiver, no red-light camera alerts, 
 - [Features](https://phonedashcam.com/phone-dashcam-features-2026): Full feature breakdown for all dashcam capabilities
 - [Android Dash Cam App](https://phonedashcam.com/android-dash-cam): Guide to using an Android phone as a dash cam; comparison vs hardware dashcams
 - [Turn an Old Phone into a Dashcam](https://phonedashcam.com/turn-old-phone-into-dashcam): Step-by-step setup guide with mount and charger recommendations
-- [Best Dash Cam App for Android](https://phonedashcam.com/best-dash-cam-app-android): Five Android dash cam apps ranked (DriveSight Dash Cam, Droid Dashcam, Driver, Dash Cam Travel, Drive Recorder) with a dated feature table; explains why AutoGuard is not ranked and that AutoBoy left Google Play in 2024
+- [Best Dash Cam App for Android](https://phonedashcam.com/best-dash-cam-app-android): Five Android dash cam apps compared by what each is best for (DriveSight Dash Cam, Droid Dashcam, Driver, Dash Cam Travel, Drive Recorder) with a dated feature table; covers why to skip AutoGuard and that AutoBoy left Google Play in 2024
 - [Phone Dashcam vs Real Dashcam](https://phonedashcam.com/phone-dashcam-vs-real-dashcam): Head-to-head comparison of phone apps vs dedicated hardware dashcams
 - [Best Speed Camera Apps 2026](https://phonedashcam.com/best-speed-camera-apps-2026): Ranked comparison of speed camera alert apps for Android
 - [Best Radar Detector Apps 2026](https://phonedashcam.com/best-radar-detector-apps-2026): Guide to radar detector and police alert apps for Android
