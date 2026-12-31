@@ -22,9 +22,12 @@ test('routePath is the single mapping for every entity type', () => {
 });
 
 test('sitemap entries dedupe by loc and keep the newest lastmod', () => {
-  const entries = sitemapEntries([...routes, { type: 'post', slug: routes[1].slug, lastModified: '2027-01-01T00:00:00.000Z' }, { type: 'bogus', slug: 'x', lastModified: '2026-01-01' }]);
-  const post = entries.find((e) => e.loc === `https://phonedashcam.com/blog/${routes[1].slug}`);
-  assert.equal(post.lastmod, '2027-01-01T00:00:00.000Z');
+  const entries = sitemapEntries([...routes, { type: 'tag', slug: 'deer', lastModified: '2027-01-01T00:00:00.000Z' }, { type: 'bogus', slug: 'x', lastModified: '2026-01-01' }]);
+  const tags = entries.filter((e) => e.loc === 'https://phonedashcam.com/blog/tag/deer');
+  assert.equal(tags.length, 1);
+  assert.equal(tags[0].lastmod, '2027-01-01T00:00:00.000Z');
+  // posts are noindex, so they stay out of the sitemap
+  for (const r of routes.filter((x) => x.type === 'post')) assert.ok(!entries.some((e) => e.loc.endsWith(`/blog/${r.slug}`)), r.slug);
   assert.ok(entries.some((e) => e.loc === 'https://phonedashcam.com/blog'));
   assert.ok(entries.some((e) => e.loc === 'https://phonedashcam.com/blog/tag/deer'));
   assert.ok(!entries.some((e) => e.loc.includes('/x')));
@@ -50,7 +53,8 @@ test('merging replaces static entries Opinly now owns and appends the rest', () 
   const merged = mergeSitemap(staticXml, sitemapEntries(routes));
   assert.equal((merged.match(/<loc>https:\/\/phonedashcam.com\/blog<\/loc>/g) || []).length, 1);
   assert.match(merged, /<loc>https:\/\/phonedashcam.com\/<\/loc>/);
-  assert.match(merged, /<loc>https:\/\/phonedashcam.com\/blog\/parking-mode-on-a-phone-dash-cam<\/loc>\s*<lastmod>2026-09-10T09:30:00.000Z<\/lastmod>/);
+  assert.match(merged, /<loc>https:\/\/phonedashcam.com\/blog\/tag\/deer<\/loc>\s*<lastmod>/);
+  assert.doesNotMatch(merged, /parking-mode-on-a-phone-dash-cam/);
   assert.match(merged, /xmlns:xhtml/);
   assert.ok(merged.trim().endsWith('</urlset>'));
   // garbage in → still a valid urlset

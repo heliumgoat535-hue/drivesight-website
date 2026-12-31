@@ -41,6 +41,7 @@ test('post page: article meta, BlogPosting + BreadcrumbList + FAQPage, TOC, tags
   const post = { ...fullPosts[0], title: 'Parking <mode> & "quotes"' };
   const rendered = renderPostBody(post.content, { siteUrl: 'https://phonedashcam.com' });
   const html = postPage({ post, rendered, related: posts.slice(1) });
+  assert.match(html, /<meta name="robots" content="noindex, follow">/);
   assert.match(html, /<title>Parking &lt;mode&gt; &amp; &quot;quotes&quot; \| DriveSight<\/title>/);
   assert.match(html, /<meta property="og:type" content="article">/);
   assert.match(html, /<meta property="article:published_time" content="2026-09-01T12:00:00.000Z">/);

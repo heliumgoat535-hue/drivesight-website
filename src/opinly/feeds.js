@@ -1,6 +1,6 @@
 // sitemap.xml (static file + Opinly routes merged) and the blog RSS feed.
 
-import { SITE_NAME, BLOG_PREFIX, RSS_PATH, RSS_LIMIT, absUrl, routePath } from './config.js';
+import { SITE_NAME, BLOG_PREFIX, RSS_PATH, RSS_LIMIT, INDEX_POSTS, absUrl, routePath } from './config.js';
 import { escapeHtml } from './render.js';
 
 const EMPTY_URLSET = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n</urlset>\n';
@@ -25,6 +25,7 @@ export function sitemapEntries(routes) {
     const path = routePath(r.type, r.slug);
     if (!path) continue;
     if (r.type === 'home') homeMod = r.lastModified;
+    if (r.type === 'post' && !INDEX_POSTS) continue;
     add(path, r.lastModified);
   }
   // The category and author directories are indexable pages of ours that the

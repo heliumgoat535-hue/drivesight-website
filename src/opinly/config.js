@@ -50,6 +50,11 @@ export const SITE_AUTHOR = {
 // is dropped rather than letting it push a title over.
 export const TITLE_MAX = 60;
 
+// Opinly posts are auto-written. Google traffic to the whole site collapsed on
+// 2026-07-20, most likely over mass-produced posts, so these stay readable but
+// out of search: noindex on every post, and no post URLs in the sitemap.
+export const INDEX_POSTS = false;
+
 export const PAGE_SIZE = 12;
 export const RSS_LIMIT = 20;
 

@@ -3,7 +3,7 @@
 
 import {
   SITE_URL, SITE_NAME, BLOG_PREFIX, RSS_PATH, ARCHIVE_PATH, PIXEL_KEY, PIXEL_SRC, EVENTS_SCRIPT,
-  DEFAULT_OG_IMAGE, SITE_AUTHOR, absUrl, imageUrl, routePath,
+  DEFAULT_OG_IMAGE, SITE_AUTHOR, INDEX_POSTS, absUrl, imageUrl, routePath,
 } from './config.js';
 import { escapeHtml } from './render.js';
 import {
@@ -466,6 +466,7 @@ export function postPage({ post, rendered, related = [] }) {
       modifiedTime: modified,
       authorUrl: absUrl(author.href),
       tags: (post.tags || []).map((t) => t.name),
+      noindex: !INDEX_POSTS,
     }),
     body,
     jsonLd: [

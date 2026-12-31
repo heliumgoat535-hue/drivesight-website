@@ -84,7 +84,7 @@ test('sitemap merges Opinly routes into the static file; RSS is served', async (
   assert.equal(sm.status, 200);
   const xml = await sm.text();
   assert.equal((xml.match(/<loc>https:\/\/phonedashcam.com\/blog<\/loc>/g) || []).length, 1);
-  assert.match(xml, /<loc>https:\/\/phonedashcam.com\/blog\/deer-season-driving-what-a-dash-cam-sees-first<\/loc>/);
+  assert.doesNotMatch(xml, /<loc>https:\/\/phonedashcam.com\/blog\/deer-season-driving-what-a-dash-cam-sees-first<\/loc>/);
   const rss = await get('/blog/rss.xml');
   assert.equal(rss.status, 200);
   assert.match(rss.headers.get('content-type'), /application\/rss\+xml/);
